@@ -45,3 +45,22 @@ print("امتیاز غیر اسپم (با لاپلاس):", calc_not_spam_score(p
 custom_email = {"جلسه": 1, "رایگان": 1, "برنده": 0}
 print("\n=== داده دلخواه ===")
 print("امتیاز غیر اسپم (با لاپلاس):", calc_not_spam_score(custom_email))
+
+
+output:
+
+PS C:\Program Files\Microsoft VS Code> & 'C:\Users\DSI\AppData\Local\Programs\Python\Python315\python.exe' 'c:\Users\DSI\Desktop\j12_laplace_naive_bayes.py'
+=== ایمیل اصلی PDF ===
+P(غیر اسپم) = 0.5
+P(جلسه=0 | غیر اسپم) = 0.25
+P(رایگان=1 | غیر اسپم) = 0.5
+P(برنده=1 | غیر اسپم) = 0.25
+امتیاز غیر اسپم (با لاپلاس): 0.015625
+
+=== داده دلخواه ===
+P(غیر اسپم) = 0.5
+P(جلسه=1 | غیر اسپم) = 0.75
+P(رایگان=1 | غیر اسپم) = 0.5
+P(برنده=0 | غیر اسپم) = 0.75
+امتیاز غیر اسپم (با لاپلاس): 0.140625
+PS C:\Program Files\Microsoft VS Code> 
